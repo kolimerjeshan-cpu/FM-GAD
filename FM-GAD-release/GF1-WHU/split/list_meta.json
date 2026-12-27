@@ -1,0 +1,27 @@
+{
+ "seed": 42,
+ "unit": "patch（小图名，不含扩展名）",
+ "note": "每个数据集内部独立 8:1:1（按 patch 随机，同一景的块可能重叠）",
+ "n_total": 1674,
+ "n_train": 1340,
+ "n_val": 167,
+ "n_test": 167,
+ "ratios": {
+  "1_2": {
+   "n_label": 670,
+   "n_unlabel": 670
+  },
+  "1_4": {
+   "n_label": 335,
+   "n_unlabel": 1005
+  },
+  "1_8": {
+   "n_label": 168,
+   "n_unlabel": 1172
+  },
+  "1_16": {
+   "n_label": 84,
+   "n_unlabel": 1256
+  }
+ }
+}
