@@ -1,0 +1,21 @@
+{
+ "seed": 42,
+ "unit": "patch",
+ "n_train": 1600,
+ "n_val": 200,
+ "n_test": 200,
+ "ratios": {
+  "1_4": {
+   "n_label": 400,
+   "n_unlabel": 1200
+  },
+  "1_8": {
+   "n_label": 200,
+   "n_unlabel": 1400
+  },
+  "1_16": {
+   "n_label": 100,
+   "n_unlabel": 1500
+  }
+ }
+}
